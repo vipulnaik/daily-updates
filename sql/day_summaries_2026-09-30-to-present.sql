@@ -35,4 +35,9 @@ insert into day_summaries(date, day_job_liftigniter_and_arena_daily_update, pers
   ('2026-10-29',6600,2474,108,0,0,85,0,4,33,1,556,167,null),
   ('2026-10-30',6601,2475,103,0,1,45,0,0,98,1,484,248,null),
   ('2026-10-31',6602,2476,35,0,10,95,0,0,30,1,659,219,null),
-  ('2026-11-01',6603,2477,19,0,91,103,0,0,21,0,653,158,'Instead of doing a cyclic personal chore with long time block commitment, I spent the equivalent chunk of time on devops work (software installation and setup). I do not have a clear memory of why I made the choice, but I believe it had to do with trying to use the daylight saving switch to move my schedule to a little earlier and not yield the entire savings.');
+  ('2026-11-01',6603,2477,19,0,91,103,0,0,21,0,653,158,'Instead of doing a cyclic personal chore with long time block commitment, I spent the equivalent chunk of time on devops work (software installation and setup). I do not have a clear memory of why I made the choice, but I believe it had to do with trying to use the daylight saving switch to move my schedule to a little earlier and not yield the entire savings.'),
+  /* Week of 2026-11-02 */
+  ('2026-11-02',6604,2478,77,0,0,62,0,0,145,1,548,193,null),
+  ('2026-11-03',6606,2479,182,0,0,95,0,0,110,1,544,262,null),
+  ('2026-11-04',6607,2480,132,0,25,18,0,0,171,1,719,174,null),
+  ('2026-11-05',6608,2481,96,2,6,40,0,0,195,1,660,148,null);
