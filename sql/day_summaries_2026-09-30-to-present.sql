@@ -48,4 +48,7 @@ insert into day_summaries(date, day_job_liftigniter_and_arena_daily_update, pers
   ('2026-11-09',6612,2485,60,8,0,111,0,0,152,0,676,151,'I spent a bunch of time in the afternoon getting through part of the photo-taking portion of the dental self-exam checklist, and more time later in the evening on followup organizing work. I also didn''t want to delay sleep too much in light of the upcoming dental cleaning appointment, so given the time squeeze I decided to not do any cyclic personal chores with long time block commitment'),
   ('2026-11-10',6613,2486,40,93,0,109,3,0,90,1,685,121,null),
   ('2026-11-11',null,2487,0,30,0,155,2,0,102,1,434,153,'I had a dental cleaning appointment in the early afternoon; see https://github.com/vipulnaik/diet-exercise-health/blob/master/events/2026/2026-11-11-dental-cleaning.md for details. That, plus a Trader Joe''s trip later in the day, took a large chunk of my day. There were also no work alerts, so I ended up spending no time on the day job.'),
-  ('2026-11-12',6615,2488,96,4,0,122,1,0,147,1,585,274,null);
+  ('2026-11-12',6615,2488,96,4,0,122,1,0,147,1,585,274,null),
+  ('2026-11-13',6616,2489,39,0,45,2,13,0,142,1,700,159,null),
+  ('2026-11-14',6617,2490,34,62,0,73,0,0,76,1,490,179,null),
+  ('2026-11-15',6618,2491,102,60,0,88,0,0,75,1,601,263,null);
