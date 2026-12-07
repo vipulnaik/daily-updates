@@ -56,4 +56,7 @@ insert into day_summaries(date, day_job_liftigniter_and_arena_daily_update, pers
   ('2026-11-16',6619,2492,105,9,0,23,0,0,139,1,661,158,null),
   ('2026-11-17',6620,2493,87,49,0,35,0,42,27,1,595,183,null),
   ('2026-11-18',6621,2494,67,23,0,0,0,0,180,0,665,167,'It was raining all day on this day, and all the cyclic personal chores with long time block commitment that I could do were tied to going outside the house, so I decided to not do any cyclic personal chore with long time block commitment, and use the extra time to clear my dishwashing backlog instead.'),
-  ('2026-11-19',6622,2495,38,27,0,60,0,4,237,1,592,151,null);
+  ('2026-11-19',6622,2495,38,27,0,60,0,4,237,1,592,151,null),
+  ('2026-11-20',6623,2496,1,35,0,109,0,0,134,1,539,300,null),
+  ('2026-11-21',6624,2497,84,0,6,33,0,0,154,1,657,140,null),
+  ('2026-11-22',6625,2498,83,0,0,25,0,0,54,1,506,231,null);
