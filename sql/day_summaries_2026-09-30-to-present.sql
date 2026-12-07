@@ -59,4 +59,9 @@ insert into day_summaries(date, day_job_liftigniter_and_arena_daily_update, pers
   ('2026-11-19',6622,2495,38,27,0,60,0,4,237,1,592,151,null),
   ('2026-11-20',6623,2496,1,35,0,109,0,0,134,1,539,300,null),
   ('2026-11-21',6624,2497,84,0,6,33,0,0,154,1,657,140,null),
-  ('2026-11-22',6625,2498,83,0,0,25,0,0,54,1,506,231,null);
+  ('2026-11-22',6625,2498,83,0,0,25,0,0,54,1,506,231,null),
+  /* Week of 2026-11-23 */
+  ('2026-11-23',6626,2499,127,2,0,80,0,0,64,0,415,217,'I made an Amazon Hub Locker trip to pick up my packages; this displaced the time slot for fitting in a cyclic personal chore with long time block commitment. This was also the day that my respiratory infection symptoms started, but at a mild enough level that I did not identify it as a respiratory infection. See https://github.com/vipulnaik/diet-exercise-health/blob/master/events/2026/2026-11-23-onward-respiratory-infection-likely-common-cold.md for more details.'),
+  ('2026-11-24',6627,2500,25,49,0,144,0,0,97,2,439,213,null),
+  ('2026-11-25',6628,2501,8,46,0,60,0,0,241,1,546,241,null),
+  ('2026-11-26',6629,2502,12,29,10,102,0,0,70,1,611,174,'This was Thanksgiving Day, and it also happened to be the day that the runny nose for my ongoing respiratory infection started picking up in the evening.');
