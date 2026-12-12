@@ -20,4 +20,8 @@ do
         gh issue view $i > $i.md
         echo "Downloaded issue $i"
 done
+echo ""
+echo "Done downloading, now checking syntax ..."
+echo ""
 ./check-syntax.sh
+echo ""
