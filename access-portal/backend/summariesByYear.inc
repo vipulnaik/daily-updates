@@ -36,6 +36,7 @@ for ($i = 0; $i < $yearSummariesNotesResult -> num_rows; $i++) {
 }
 print '<h4 id="summariesByYear">Summaries by year ('.$yearSummariesNotesResult -> num_rows.' rows excluding current year)</h4>';
 print "\n";
+print '<p>Jump to summaries by <a href="#summariesByQuarter">quarter</a>, <a href="#summariesByMonth">month</a>, <a href="#summariesByWeek">week</a>, <a href="#summariesByDay">day</a></p>';
 print '<table id="myTableSummariesByYear" class="tablesorter">'."\n";
 print "<thead>\n";
 print '<tr><th>Year</th>';

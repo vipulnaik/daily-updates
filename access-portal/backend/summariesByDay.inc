@@ -5,6 +5,7 @@ $summariesResult = $mysqli -> query($summariesQuery);
 
 print '<h4 id="summariesByDay">Summaries by day ('.$summariesResult -> num_rows.' rows)</h4>';
 print "\n";
+print '<p>Jump to summaries by <a href="#summariesByYear">year</a>, <a href="#summariesByQuarter">quarter</a>, <a href="#summariesByMonth">month</a>, <a href="#summariesByWeek">week</a></p>';
 print '<table id="myTableSummariesByDay" class="tablesorter">'."\n";
 print "<thead>\n";
 print '<tr><th>Date</th>';

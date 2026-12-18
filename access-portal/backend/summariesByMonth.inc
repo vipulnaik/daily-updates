@@ -37,6 +37,7 @@ for ($i = 0; $i < $monthSummariesNotesResult -> num_rows; $i++) {
 
 print '<h4 id="summariesByMonth">Summaries by month ('.$monthSummariesNotesResult -> num_rows.' rows excluding current month)</h4>';
 print "\n";
+print '<p>Jump to summaries by <a href="#summariesByYear">year</a>, <a href="#summariesByQuarter">quarter</a>, <a href="#summariesByWeek">week</a>, <a href="#summariesByDay">day</a></p>';
 print '<table id="myTableSummariesByMonth" class="tablesorter">'."\n";
 print "<thead>\n";
 print '<tr><th>Start date</th>';
