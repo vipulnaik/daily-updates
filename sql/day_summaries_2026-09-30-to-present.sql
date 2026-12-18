@@ -72,4 +72,7 @@ insert into day_summaries(date, day_job_liftigniter_and_arena_daily_update, pers
   ('2026-11-30',6632,2506,20,45,0,73,0,0,111,0,561,280,'Although I did not do any cyclic personal chores with long time block commitment, I still did two cyclic personal chores: cleanup for yesterday''s potatoes prep, and a Berkeley Bowl trip. I also had a huge backlog of documentation and recording tasks that I caught up on in the evening, much of which had built up over a hectic preceding day. Together, these squeezed out time for cyclic personal chores with long time block commitment. The potatoes prep and subsequent meal from the previous day stretched past midnight, which is why the secondary laptop screen minutes show up as high for this day and low for the previous day.'),
   ('2026-12-01',6633,2507,74,24,0,65,0,0,147,1,560,162,null),
   ('2026-12-02',6634,2508,28,43,0,117,0,0,58,1,486,286,null),
-  ('2026-12-03',6635,2509,153,5,0,18,0,0,165,1,708,165,null);
+  ('2026-12-03',6635,2509,153,5,0,18,0,0,165,1,708,165,null),
+  ('2026-12-04',6636,2510,35,0,0,87,0,0,157,1,455,157,null),
+  ('2026-12-05',6637,2511,111,34,0,68,0,0,30,0,627,205,'There was no single major cause of my not doing any cyclic personal chore with long time block commitment. Rather, it looks like this day was spent in a lot of general hands-on computer work catch-up, including catching up with daily updates data entry and entertainment and self-education recording, and this ended up squeezing out time that I might otherwise devote to a cyclic personal chore.'),
+  ('2026-12-06',6638,2512,36,43,0,63,0,0,87,1,552,178,null);
